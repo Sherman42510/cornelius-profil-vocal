@@ -8,7 +8,7 @@ type ProfileSettings = {
 };
 
 const addon: AddonDefinition<ProfileSettings, Record<string, never>> = {
-  id: 'profil-vocal',
+  id: 'profil_vocal',
   apiVersion: 1,
   version: '1.0.0',
   minCoreVersion: '0.4.2',
@@ -46,7 +46,7 @@ const addon: AddonDefinition<ProfileSettings, Record<string, never>> = {
   freshMs: 60_000,
   tools: [],
   async collect() {
-    return { data: {}, source: { provider: 'profil-vocal', sourceId: 'foyer' } };
+    return { data: {}, source: { provider: 'profil_vocal', sourceId: 'foyer' } };
   },
   present() {
     return {
